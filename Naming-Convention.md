@@ -1,0 +1,1 @@
+This project uses Anchor-Buoy with the three-letter convention.
